@@ -1,0 +1,6 @@
+*.env
+*.venv
+knowledge_base/**/*
+__pycache__/
+.venv/
+myenv/
